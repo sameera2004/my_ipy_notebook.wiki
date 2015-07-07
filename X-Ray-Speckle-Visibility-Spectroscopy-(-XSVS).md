@@ -1,1 +1,3 @@
-# X-Ray Speckle Visibility Spectroscopy
+# X-Ray Speckle Visibility Spectroscopy (XSVS)
+
+In X-Ray photon correlation spectroscopy(XPCS) experiments data is a recording of long series of images(movies). It is used to measure the dynamics of the multi-speckle scattering data. However, that is not always possible. Therefore, XSVS is developed to obtain the dynamics information by analyzing the photon statistics and calculating the speckle contrast in single scattering patterns.
