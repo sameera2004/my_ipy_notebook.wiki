@@ -5,4 +5,4 @@ In X-Ray photon correlation spectroscopy(XPCS) experiments data is a recording o
 In the XSVS, the dynamics are measured from single diffraction patterns. the speckle visibility('or speckle contrast) is citified as a function of integration time. If the integration time increases, the speckles will appear
 'blurred'.
 
-![](Screen Shot 2015-07-07 at 6.29.59 PM)
+![(Screen Shot 2015-07-07 at 6.29.59 PM)]
