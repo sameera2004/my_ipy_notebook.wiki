@@ -7,3 +7,4 @@ In the XSVS, the dynamics are measured from single diffraction patterns. the spe
 
 _Speckle-visibility spectroscopy: A tool to study time-varying dynamics_
 _R. Bandyopadhyay,∗ A.S. Gittings, S.S. Suh, P.K. Dixon,† and D.J. Durian‡ Department of Physics and Astronomy, University of California, Los Angeles, CA 90095, USA._
+
